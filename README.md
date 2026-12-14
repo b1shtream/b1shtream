@@ -1,5 +1,7 @@
 # Hi, I'm Riya Bisht
 
+<img src="assets/riya-in-the-lab.jpg" alt="Riya in a lab coat and safety goggles" width="240" align="right" />
+
 Breaking and building from first principles. Computers <3
 
 I'm fascinated by living systems and what happens when we give
@@ -13,6 +15,8 @@ My rabbit holes used to be compilers, computer systems, and squeezing
 neural networks onto FPGAs. These days, they also include cells,
 lab robots, longevity, and how AI might learn to do useful science.
 There's a lot I don't know yet. That's part of what keeps me curious.
+
+<br clear="right" />
 
 ### Current rabbit holes 🧬
 
