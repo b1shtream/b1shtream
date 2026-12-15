@@ -1,0 +1,40 @@
+name: Code in the wild
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/contributions.py
+      - assets/helix.png
+      - .github/workflows/contributions.yml
+
+permissions:
+  contents: write
+concurrency:
+  group: public-pr-tracker
+
+jobs:
+  refresh:
+    if: github.repository == 'b1shtream/b1shtream' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install renderer
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y python3-pil fonts-liberation
+      - name: Refresh public contributions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: /usr/bin/python3 scripts/contributions.py
+      - name: Publish changed snapshot
+        run: |
+          git add README.md assets/code-in-the-wild.png
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh public pull request activity"
+          git push origin HEAD:main

@@ -38,6 +38,56 @@ There's a lot I don't know yet. That's part of what keeps me curious.
 - [**Logic gate networks on FPGAs**](https://github.com/b1shtream/conv_differentiable_logic_gate_networks):
   exploring how much computation we can squeeze into hardware
 
+<!-- public-prs:start -->
+![Code in the wild — five recently updated public PR repositories](assets/code-in-the-wild.png)
+
+<details>
+<summary><strong>All 38 repositories · 52 pull requests</strong> · Updated Dec 16, 2026 · Refreshes every 6 hours</summary>
+
+| Repository | Public pull requests |
+| :--- | :--- |
+| [Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi) | [#1117](https://github.com/Physical-Intelligence/openpi/pull/1117) open |
+| [NVIDIA/Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T) | [#846](https://github.com/NVIDIA/Isaac-GR00T/pull/846) open |
+| [kundajelab/DART-Eval](https://github.com/kundajelab/DART-Eval) | [#17](https://github.com/kundajelab/DART-Eval/pull/17) open |
+| [EdisonScientific/BixBench3](https://github.com/EdisonScientific/BixBench3) | [#3](https://github.com/EdisonScientific/BixBench3/pull/3) open |
+| [latchbio/proteomicsbench-bottom-up](https://github.com/latchbio/proteomicsbench-bottom-up) | [#1](https://github.com/latchbio/proteomicsbench-bottom-up/pull/1) open |
+| [bio-learn/biolearn](https://github.com/bio-learn/biolearn) | [#261](https://github.com/bio-learn/biolearn/pull/261) open, [#260](https://github.com/bio-learn/biolearn/pull/260) open |
+| [scverse/pertpy](https://github.com/scverse/pertpy) | [#1249](https://github.com/scverse/pertpy/pull/1249) merged |
+| [Proteobench/ProteoBench](https://github.com/Proteobench/ProteoBench) | [#1213](https://github.com/Proteobench/ProteoBench/pull/1213) merged |
+| [PyLabRobot/pylabrobot](https://github.com/PyLabRobot/pylabrobot) | [#1768](https://github.com/PyLabRobot/pylabrobot/pull/1768) open |
+| [MolecularAI/REINVENT4](https://github.com/MolecularAI/REINVENT4) | [#376](https://github.com/MolecularAI/REINVENT4/pull/376) open |
+| [Future-House/BixBench](https://github.com/Future-House/BixBench) | [#52](https://github.com/Future-House/BixBench/pull/52) open |
+| [OATML-Markslab/ProteinGym](https://github.com/OATML-Markslab/ProteinGym) | [#138](https://github.com/OATML-Markslab/ProteinGym/pull/138) open |
+| [zhao-zy15/RareArena](https://github.com/zhao-zy15/RareArena) | [#4](https://github.com/zhao-zy15/RareArena/pull/4) open |
+| [J-SNACKKB/FLIP](https://github.com/J-SNACKKB/FLIP) | [#31](https://github.com/J-SNACKKB/FLIP/pull/31) open |
+| [di-omics/longevity-rl](https://github.com/di-omics/longevity-rl) | [#3](https://github.com/di-omics/longevity-rl/pull/3) open, [#2](https://github.com/di-omics/longevity-rl/pull/2) open |
+| [kubevela/kubevela.github.io](https://github.com/kubevela/kubevela.github.io) | [#1271](https://github.com/kubevela/kubevela.github.io/pull/1271) closed |
+| [root-project/root](https://github.com/root-project/root) | [#16196](https://github.com/root-project/root/pull/16196) closed |
+| [unikraft/docs](https://github.com/unikraft/docs) | [#376](https://github.com/unikraft/docs/pull/376) open, [#388](https://github.com/unikraft/docs/pull/388) open |
+| [b1shtream/8-bit-cpu](https://github.com/b1shtream/8-bit-cpu) | [#1](https://github.com/b1shtream/8-bit-cpu/pull/1) merged |
+| [compiler-research/compiler-research.github.io](https://github.com/compiler-research/compiler-research.github.io) | [#204](https://github.com/compiler-research/compiler-research.github.io/pull/204) merged, [#203](https://github.com/compiler-research/compiler-research.github.io/pull/203) merged, [#202](https://github.com/compiler-research/compiler-research.github.io/pull/202) merged, [#175](https://github.com/compiler-research/compiler-research.github.io/pull/175) merged, [#174](https://github.com/compiler-research/compiler-research.github.io/pull/174) merged, [#173](https://github.com/compiler-research/compiler-research.github.io/pull/173) merged |
+| [wlav/cppyy](https://github.com/wlav/cppyy) | [#234](https://github.com/wlav/cppyy/pull/234) merged, [#233](https://github.com/wlav/cppyy/pull/233) open |
+| [compiler-research/xeus-cpp](https://github.com/compiler-research/xeus-cpp) | [#56](https://github.com/compiler-research/xeus-cpp/pull/56) merged, [#57](https://github.com/compiler-research/xeus-cpp/pull/57) merged |
+| [unikraft/unikraft](https://github.com/unikraft/unikraft) | [#1106](https://github.com/unikraft/unikraft/pull/1106) merged |
+| [unikraft/app-elfloader](https://github.com/unikraft/app-elfloader) | [#32](https://github.com/unikraft/app-elfloader/pull/32) merged |
+| [unikraft/app-wamr](https://github.com/unikraft/app-wamr) | [#6](https://github.com/unikraft/app-wamr/pull/6) closed |
+| [unikraft/dynamic-apps](https://github.com/unikraft/dynamic-apps) | [#71](https://github.com/unikraft/dynamic-apps/pull/71) merged |
+| [unikraft/lib-mimalloc](https://github.com/unikraft/lib-mimalloc) | [#7](https://github.com/unikraft/lib-mimalloc/pull/7) open |
+| [unikraft/lib-intx](https://github.com/unikraft/lib-intx) | [#5](https://github.com/unikraft/lib-intx/pull/5) open |
+| [unikraft/lib-zlib](https://github.com/unikraft/lib-zlib) | [#10](https://github.com/unikraft/lib-zlib/pull/10) open |
+| [infoslack/awesome-unikernels](https://github.com/infoslack/awesome-unikernels) | [#5](https://github.com/infoslack/awesome-unikernels/pull/5) merged |
+| [b1shtream/awesome-unikernels](https://github.com/b1shtream/awesome-unikernels) | [#1](https://github.com/b1shtream/awesome-unikernels/pull/1) merged |
+| [bradmccoydev/mentoring](https://github.com/bradmccoydev/mentoring) | [#226](https://github.com/bradmccoydev/mentoring/pull/226) merged |
+| [qascade/dcr](https://github.com/qascade/dcr) | [#66](https://github.com/qascade/dcr/pull/66) merged |
+| [b1shtream/notespwmanager](https://github.com/b1shtream/notespwmanager) | [#7](https://github.com/b1shtream/notespwmanager/pull/7) merged, [#6](https://github.com/b1shtream/notespwmanager/pull/6) merged, [#5](https://github.com/b1shtream/notespwmanager/pull/5) merged, [#3](https://github.com/b1shtream/notespwmanager/pull/3) merged, [#2](https://github.com/b1shtream/notespwmanager/pull/2) merged |
+| [negia7265/intersteller](https://github.com/negia7265/intersteller) | [#1](https://github.com/negia7265/intersteller/pull/1) merged |
+| [Ayan-thecodeking/HacktoberFest_2022_Practice-](https://github.com/Ayan-thecodeking/HacktoberFest_2022_Practice-) | [#41](https://github.com/Ayan-thecodeking/HacktoberFest_2022_Practice-/pull/41) closed |
+| [curiousgrids/first-timers](https://github.com/curiousgrids/first-timers) | [#32](https://github.com/curiousgrids/first-timers/pull/32) closed |
+| [niloysikdar/RememBirth](https://github.com/niloysikdar/RememBirth) | [#7](https://github.com/niloysikdar/RememBirth/pull/7) merged |
+
+</details>
+<!-- public-prs:end -->
+
 I believe in citizen science. I want more people to have the tools
 to follow a strange question far enough to discover something.
 
