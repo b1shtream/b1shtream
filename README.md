@@ -42,21 +42,21 @@ There's a lot I don't know yet. That's part of what keeps me curious.
 ![Code in the wild — five recently updated public PR repositories](assets/code-in-the-wild.png)
 
 <details>
-<summary><strong>All 49 repositories · 63 pull requests</strong> · Updated Dec 16, 2026 · Refreshes every 6 hours</summary>
+<summary><strong>All 49 repositories · 64 pull requests</strong> · Updated Dec 17, 2026 · Refreshes every 6 hours</summary>
 
 | Repository | Public pull requests |
 | :--- | :--- |
+| [ArcInstitute/cell-eval](https://github.com/ArcInstitute/cell-eval) | [#252](https://github.com/ArcInstitute/cell-eval/pull/252) open, [#251](https://github.com/ArcInstitute/cell-eval/pull/251) open |
+| [openproblems-bio/openproblems](https://github.com/openproblems-bio/openproblems) | [#965](https://github.com/openproblems-bio/openproblems/pull/965) merged |
 | [openproblems-bio/docs](https://github.com/openproblems-bio/docs) | [#21](https://github.com/openproblems-bio/docs/pull/21) open |
 | [theislab/scib](https://github.com/theislab/scib) | [#438](https://github.com/theislab/scib/pull/438) open |
 | [Future-House/LAB-Bench](https://github.com/Future-House/LAB-Bench) | [#25](https://github.com/Future-House/LAB-Bench/pull/25) open |
 | [Su-ISE-2001/LabRobFail](https://github.com/Su-ISE-2001/LabRobFail) | [#2](https://github.com/Su-ISE-2001/LabRobFail/pull/2) open |
 | [gersteinlab/BioCoder](https://github.com/gersteinlab/BioCoder) | [#3](https://github.com/gersteinlab/BioCoder/pull/3) open |
 | [OSU-NLP-Group/ScienceAgentBench](https://github.com/OSU-NLP-Group/ScienceAgentBench) | [#19](https://github.com/OSU-NLP-Group/ScienceAgentBench/pull/19) open |
-| [ArcInstitute/cell-eval](https://github.com/ArcInstitute/cell-eval) | [#251](https://github.com/ArcInstitute/cell-eval/pull/251) open |
 | [HexaFuture/EmbodiedLab](https://github.com/HexaFuture/EmbodiedLab) | [#1](https://github.com/HexaFuture/EmbodiedLab/pull/1) open |
 | [jwohlwend/boltz](https://github.com/jwohlwend/boltz) | [#756](https://github.com/jwohlwend/boltz/pull/756) open |
 | [mims-harvard/bio-mirage](https://github.com/mims-harvard/bio-mirage) | [#1](https://github.com/mims-harvard/bio-mirage/pull/1) open |
-| [openproblems-bio/openproblems](https://github.com/openproblems-bio/openproblems) | [#965](https://github.com/openproblems-bio/openproblems/pull/965) open |
 | [Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi) | [#1117](https://github.com/Physical-Intelligence/openpi/pull/1117) open |
 | [NVIDIA/Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T) | [#846](https://github.com/NVIDIA/Isaac-GR00T/pull/846) open |
 | [kundajelab/DART-Eval](https://github.com/kundajelab/DART-Eval) | [#17](https://github.com/kundajelab/DART-Eval/pull/17) open |
