@@ -42,12 +42,13 @@ There's a lot I don't know yet. That's part of what keeps me curious.
 ![Code in the wild — five recently updated public PR repositories](assets/code-in-the-wild.png)
 
 <details>
-<summary><strong>All 51 repositories · 67 pull requests</strong> · Updated Dec 17, 2026 · Refreshes every 6 hours</summary>
+<summary><strong>All 51 repositories · 67 pull requests</strong> · Updated Dec 18, 2026 · Refreshes every 6 hours</summary>
 
 | Repository | Public pull requests |
 | :--- | :--- |
+| [Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi) | [#1117](https://github.com/Physical-Intelligence/openpi/pull/1117) open |
+| [MolecularAI/REINVENT4](https://github.com/MolecularAI/REINVENT4) | [#376](https://github.com/MolecularAI/REINVENT4/pull/376) merged |
 | [ArcInstitute/cell-eval](https://github.com/ArcInstitute/cell-eval) | [#251](https://github.com/ArcInstitute/cell-eval/pull/251) open, [#252](https://github.com/ArcInstitute/cell-eval/pull/252) open |
-| [MolecularAI/REINVENT4](https://github.com/MolecularAI/REINVENT4) | [#376](https://github.com/MolecularAI/REINVENT4/pull/376) open |
 | [Proteobench/ProteoBench](https://github.com/Proteobench/ProteoBench) | [#1218](https://github.com/Proteobench/ProteoBench/pull/1218) open, [#1213](https://github.com/Proteobench/ProteoBench/pull/1213) merged |
 | [di-omics/longevity-rl](https://github.com/di-omics/longevity-rl) | [#2](https://github.com/di-omics/longevity-rl/pull/2) open, [#3](https://github.com/di-omics/longevity-rl/pull/3) open |
 | [openproblems-bio/docs](https://github.com/openproblems-bio/docs) | [#21](https://github.com/openproblems-bio/docs/pull/21) open |
@@ -62,7 +63,6 @@ There's a lot I don't know yet. That's part of what keeps me curious.
 | [HexaFuture/EmbodiedLab](https://github.com/HexaFuture/EmbodiedLab) | [#1](https://github.com/HexaFuture/EmbodiedLab/pull/1) open |
 | [jwohlwend/boltz](https://github.com/jwohlwend/boltz) | [#756](https://github.com/jwohlwend/boltz/pull/756) open |
 | [mims-harvard/bio-mirage](https://github.com/mims-harvard/bio-mirage) | [#1](https://github.com/mims-harvard/bio-mirage/pull/1) open |
-| [Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi) | [#1117](https://github.com/Physical-Intelligence/openpi/pull/1117) open |
 | [NVIDIA/Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T) | [#846](https://github.com/NVIDIA/Isaac-GR00T/pull/846) open |
 | [kundajelab/DART-Eval](https://github.com/kundajelab/DART-Eval) | [#17](https://github.com/kundajelab/DART-Eval/pull/17) open |
 | [EdisonScientific/BixBench3](https://github.com/EdisonScientific/BixBench3) | [#3](https://github.com/EdisonScientific/BixBench3/pull/3) open |
