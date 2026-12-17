@@ -42,13 +42,18 @@ There's a lot I don't know yet. That's part of what keeps me curious.
 ![Code in the wild — five recently updated public PR repositories](assets/code-in-the-wild.png)
 
 <details>
-<summary><strong>All 49 repositories · 64 pull requests</strong> · Updated Dec 17, 2026 · Refreshes every 6 hours</summary>
+<summary><strong>All 51 repositories · 67 pull requests</strong> · Updated Dec 17, 2026 · Refreshes every 6 hours</summary>
 
 | Repository | Public pull requests |
 | :--- | :--- |
-| [ArcInstitute/cell-eval](https://github.com/ArcInstitute/cell-eval) | [#252](https://github.com/ArcInstitute/cell-eval/pull/252) open, [#251](https://github.com/ArcInstitute/cell-eval/pull/251) open |
-| [openproblems-bio/openproblems](https://github.com/openproblems-bio/openproblems) | [#965](https://github.com/openproblems-bio/openproblems/pull/965) merged |
+| [ArcInstitute/cell-eval](https://github.com/ArcInstitute/cell-eval) | [#251](https://github.com/ArcInstitute/cell-eval/pull/251) open, [#252](https://github.com/ArcInstitute/cell-eval/pull/252) open |
+| [MolecularAI/REINVENT4](https://github.com/MolecularAI/REINVENT4) | [#376](https://github.com/MolecularAI/REINVENT4/pull/376) open |
+| [Proteobench/ProteoBench](https://github.com/Proteobench/ProteoBench) | [#1218](https://github.com/Proteobench/ProteoBench/pull/1218) open, [#1213](https://github.com/Proteobench/ProteoBench/pull/1213) merged |
+| [di-omics/longevity-rl](https://github.com/di-omics/longevity-rl) | [#2](https://github.com/di-omics/longevity-rl/pull/2) open, [#3](https://github.com/di-omics/longevity-rl/pull/3) open |
 | [openproblems-bio/docs](https://github.com/openproblems-bio/docs) | [#21](https://github.com/openproblems-bio/docs/pull/21) open |
+| [chanzuckerberg/cellxgene-census2-prototype](https://github.com/chanzuckerberg/cellxgene-census2-prototype) | [#82](https://github.com/chanzuckerberg/cellxgene-census2-prototype/pull/82) open |
+| [scverse/spatialdata-io](https://github.com/scverse/spatialdata-io) | [#464](https://github.com/scverse/spatialdata-io/pull/464) open |
+| [openproblems-bio/openproblems](https://github.com/openproblems-bio/openproblems) | [#965](https://github.com/openproblems-bio/openproblems/pull/965) merged |
 | [theislab/scib](https://github.com/theislab/scib) | [#438](https://github.com/theislab/scib/pull/438) open |
 | [Future-House/LAB-Bench](https://github.com/Future-House/LAB-Bench) | [#25](https://github.com/Future-House/LAB-Bench/pull/25) open |
 | [Su-ISE-2001/LabRobFail](https://github.com/Su-ISE-2001/LabRobFail) | [#2](https://github.com/Su-ISE-2001/LabRobFail/pull/2) open |
@@ -64,14 +69,11 @@ There's a lot I don't know yet. That's part of what keeps me curious.
 | [latchbio/proteomicsbench-bottom-up](https://github.com/latchbio/proteomicsbench-bottom-up) | [#1](https://github.com/latchbio/proteomicsbench-bottom-up/pull/1) open |
 | [bio-learn/biolearn](https://github.com/bio-learn/biolearn) | [#261](https://github.com/bio-learn/biolearn/pull/261) open, [#260](https://github.com/bio-learn/biolearn/pull/260) open |
 | [scverse/pertpy](https://github.com/scverse/pertpy) | [#1249](https://github.com/scverse/pertpy/pull/1249) merged |
-| [Proteobench/ProteoBench](https://github.com/Proteobench/ProteoBench) | [#1213](https://github.com/Proteobench/ProteoBench/pull/1213) merged |
 | [PyLabRobot/pylabrobot](https://github.com/PyLabRobot/pylabrobot) | [#1768](https://github.com/PyLabRobot/pylabrobot/pull/1768) open |
-| [MolecularAI/REINVENT4](https://github.com/MolecularAI/REINVENT4) | [#376](https://github.com/MolecularAI/REINVENT4/pull/376) open |
 | [Future-House/BixBench](https://github.com/Future-House/BixBench) | [#52](https://github.com/Future-House/BixBench/pull/52) open |
 | [OATML-Markslab/ProteinGym](https://github.com/OATML-Markslab/ProteinGym) | [#138](https://github.com/OATML-Markslab/ProteinGym/pull/138) open |
 | [zhao-zy15/RareArena](https://github.com/zhao-zy15/RareArena) | [#4](https://github.com/zhao-zy15/RareArena/pull/4) open |
 | [J-SNACKKB/FLIP](https://github.com/J-SNACKKB/FLIP) | [#31](https://github.com/J-SNACKKB/FLIP/pull/31) open |
-| [di-omics/longevity-rl](https://github.com/di-omics/longevity-rl) | [#3](https://github.com/di-omics/longevity-rl/pull/3) open, [#2](https://github.com/di-omics/longevity-rl/pull/2) open |
 | [kubevela/kubevela.github.io](https://github.com/kubevela/kubevela.github.io) | [#1271](https://github.com/kubevela/kubevela.github.io/pull/1271) closed |
 | [root-project/root](https://github.com/root-project/root) | [#16196](https://github.com/root-project/root/pull/16196) closed |
 | [unikraft/docs](https://github.com/unikraft/docs) | [#376](https://github.com/unikraft/docs/pull/376) open, [#388](https://github.com/unikraft/docs/pull/388) open |
