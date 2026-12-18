@@ -42,15 +42,15 @@ There's a lot I don't know yet. That's part of what keeps me curious.
 ![Code in the wild — five recently updated public PR repositories](assets/code-in-the-wild.png)
 
 <details>
-<summary><strong>All 51 repositories · 67 pull requests</strong> · Updated Dec 18, 2026 · Refreshes every 6 hours</summary>
+<summary><strong>All 51 repositories · 67 pull requests</strong> · Updated Dec 19, 2026 · Refreshes every 6 hours</summary>
 
 | Repository | Public pull requests |
 | :--- | :--- |
+| [Proteobench/ProteoBench](https://github.com/Proteobench/ProteoBench) | [#1218](https://github.com/Proteobench/ProteoBench/pull/1218) open, [#1213](https://github.com/Proteobench/ProteoBench/pull/1213) merged |
 | [PyLabRobot/pylabrobot](https://github.com/PyLabRobot/pylabrobot) | [#1768](https://github.com/PyLabRobot/pylabrobot/pull/1768) open |
 | [Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi) | [#1117](https://github.com/Physical-Intelligence/openpi/pull/1117) open |
 | [MolecularAI/REINVENT4](https://github.com/MolecularAI/REINVENT4) | [#376](https://github.com/MolecularAI/REINVENT4/pull/376) merged |
 | [ArcInstitute/cell-eval](https://github.com/ArcInstitute/cell-eval) | [#251](https://github.com/ArcInstitute/cell-eval/pull/251) open, [#252](https://github.com/ArcInstitute/cell-eval/pull/252) open |
-| [Proteobench/ProteoBench](https://github.com/Proteobench/ProteoBench) | [#1218](https://github.com/Proteobench/ProteoBench/pull/1218) open, [#1213](https://github.com/Proteobench/ProteoBench/pull/1213) merged |
 | [di-omics/longevity-rl](https://github.com/di-omics/longevity-rl) | [#2](https://github.com/di-omics/longevity-rl/pull/2) open, [#3](https://github.com/di-omics/longevity-rl/pull/3) open |
 | [openproblems-bio/docs](https://github.com/openproblems-bio/docs) | [#21](https://github.com/openproblems-bio/docs/pull/21) open |
 | [chanzuckerberg/cellxgene-census2-prototype](https://github.com/chanzuckerberg/cellxgene-census2-prototype) | [#82](https://github.com/chanzuckerberg/cellxgene-census2-prototype/pull/82) open |
