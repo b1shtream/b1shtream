@@ -46,6 +46,7 @@ There's a lot I don't know yet. That's part of what keeps me curious.
 
 | Repository | Public pull requests |
 | :--- | :--- |
+| [PyLabRobot/pylabrobot](https://github.com/PyLabRobot/pylabrobot) | [#1768](https://github.com/PyLabRobot/pylabrobot/pull/1768) open |
 | [Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi) | [#1117](https://github.com/Physical-Intelligence/openpi/pull/1117) open |
 | [MolecularAI/REINVENT4](https://github.com/MolecularAI/REINVENT4) | [#376](https://github.com/MolecularAI/REINVENT4/pull/376) merged |
 | [ArcInstitute/cell-eval](https://github.com/ArcInstitute/cell-eval) | [#251](https://github.com/ArcInstitute/cell-eval/pull/251) open, [#252](https://github.com/ArcInstitute/cell-eval/pull/252) open |
@@ -69,7 +70,6 @@ There's a lot I don't know yet. That's part of what keeps me curious.
 | [latchbio/proteomicsbench-bottom-up](https://github.com/latchbio/proteomicsbench-bottom-up) | [#1](https://github.com/latchbio/proteomicsbench-bottom-up/pull/1) open |
 | [bio-learn/biolearn](https://github.com/bio-learn/biolearn) | [#261](https://github.com/bio-learn/biolearn/pull/261) open, [#260](https://github.com/bio-learn/biolearn/pull/260) open |
 | [scverse/pertpy](https://github.com/scverse/pertpy) | [#1249](https://github.com/scverse/pertpy/pull/1249) merged |
-| [PyLabRobot/pylabrobot](https://github.com/PyLabRobot/pylabrobot) | [#1768](https://github.com/PyLabRobot/pylabrobot/pull/1768) open |
 | [Future-House/BixBench](https://github.com/Future-House/BixBench) | [#52](https://github.com/Future-House/BixBench/pull/52) open |
 | [OATML-Markslab/ProteinGym](https://github.com/OATML-Markslab/ProteinGym) | [#138](https://github.com/OATML-Markslab/ProteinGym/pull/138) open |
 | [zhao-zy15/RareArena](https://github.com/zhao-zy15/RareArena) | [#4](https://github.com/zhao-zy15/RareArena/pull/4) open |
